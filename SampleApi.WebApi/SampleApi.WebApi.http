@@ -1,0 +1,35 @@
+GET {{HostAddress}}/foobar/add?a=10&b=5
+Accept: application/json
+X-Api-Key: {{api-key}}
+
+###
+
+GET {{HostAddress}}/foobar/add?a=10&b=5
+Accept: application/xml
+X-Api-Key: {{api-key}}
+
+###
+
+GET {{HostAddress}}/foobar/subtract?a=10&b=5
+Accept: application/json
+X-Api-Key: {{api-key}}
+
+###
+
+GET {{HostAddress}}/foobar/subtract?a=10&b=5
+Accept: application/xml
+X-Api-Key: {{api-key}}
+
+###
+
+GET {{HostAddress}}/foobar/multiply?a=10&b=5
+Accept: application/json
+X-Api-Key: {{api-key}}
+
+###
+
+GET {{HostAddress}}/foobar/multiply?a=10&b=5
+Accept: application/xml
+X-Api-Key: {{api-key}}
+
+###
